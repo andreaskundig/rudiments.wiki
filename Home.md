@@ -1,0 +1,10 @@
+Nous sautons les pieds devant dans le [chapitre 15](http://eloquentjavascript.net/15_game.html) du livre eloquent javascript, pour écrire un jeu.
+
+## Un premier document: [page.html](https://rawgit.com/andreaskundig/rudiments/fd992e83a/page.html)
+```
+<html><head></head>
+  <body>
+    <span style="color:red; font-size:20em">bonjour</span> au revoir
+  </body>
+</html>
+```
