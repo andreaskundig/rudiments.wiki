@@ -12,3 +12,9 @@ Le jeu va tourner dans sur une page html. Voilà à quoi ressemble le html:
 </html>
 ```
 Ouverte par un navigateur, cette page s'affiche [ainsi](https://rawgit.com/andreaskundig/rudiments/fd992e83a/page.html)
+
+## modifier la page dans la console html
+modifier la couleur de bonjour avec du javascript, dans la console:
+```
+document.getElementsByTagName('span')[0].style.color = 'green'
+```
