@@ -1,4 +1,4 @@
-## eloquent javascript
+## Ecrire un jeu en javascript
 
 Nous sautons les pieds joints dans le [chapitre 15](http://eloquentjavascript.net/15_game.html) du livre eloquent javascript: écrire un jeu.
 
