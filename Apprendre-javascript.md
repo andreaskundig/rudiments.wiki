@@ -1,4 +1,6 @@
-Nous sautons les pieds devant dans le [chapitre 15](http://eloquentjavascript.net/15_game.html) du livre eloquent javascript, pour écrire un jeu.
+## eloquent javascript
+
+Nous sautons les pieds joints dans le [chapitre 15](http://eloquentjavascript.net/15_game.html) du livre eloquent javascript: écrire un jeu.
 
 ## Un premier document: [page.html](https://rawgit.com/andreaskundig/rudiments/fd992e83a/page.html)
 ```
