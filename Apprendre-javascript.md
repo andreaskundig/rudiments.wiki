@@ -1,8 +1,9 @@
-## Ecrire un jeu en javascript
+## Ecrire un jeu
 
 Nous sautons les pieds joints dans le [chapitre 15](http://eloquentjavascript.net/15_game.html) du livre eloquent javascript: écrire un jeu.
 
-## Un premier document: [page.html](https://rawgit.com/andreaskundig/rudiments/fd992e83a/page.html)
+## Un premier aperçu de html
+Le jeu va tourner dans sur une page html. Voilà à quoi ressemble le html:
 ```
 <html><head></head>
   <body>
@@ -10,3 +11,4 @@ Nous sautons les pieds joints dans le [chapitre 15](http://eloquentjavascript.ne
   </body>
 </html>
 ```
+Ouverte par un navigateur, cette page s'affiche [ainsi](https://rawgit.com/andreaskundig/rudiments/fd992e83a/page.html)
