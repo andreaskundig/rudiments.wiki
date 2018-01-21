@@ -41,12 +41,43 @@ Ici les **x** représentent le sol et les murs, les **o** des pièces de monnaie
 En écrivant ceci dans la console, puis en appuyant enter, on définit une variable qui s'appelle toto et qui a la valeur 234.
 ```
 >> var toto = 234
+<- undefined
 ```
 Si on écrit maintenant toto et qu'on appuie de nouveau enter, la console affiche la valeur de la variable toto.
 ```
 >> toto
 <- 234
 ```
-
+On peut utiliser la variable dans une addition:
+```
+>> toto + 2
+<- 236
+```
+On peut changer la valeur de la variable toto
+```
+>> toto = 2008
+<- undefined
+>> toto
+<- 2008
+```
+Jusqu'ici nous avons toujours donné à toto une valeur de nombre. Nous pouvons lui donner d'autres types de valeurs, par exemple une liste de nombre. On appelle ça un _Array_, en français on peut aussi dire _tableau_.
+```
+>> toto = [2, 5, 9, 4]
+<- Array [ 2, 5, 9, 4]
+```
+On peut accéder aux différents éléments d'un Array par son index, qui est le numéro d'un élément. On commence toujours à compter par zéro.
+```
+>> toto[0]
+<- 2
+>> toto[1]
+<- 5
+>> toto[3]
+<- 4
+```
+Un Array vient avec des fonctions qui sont utiles pour travailler avec. Par exemple la fonction **indexOf** qui permet de savoir l'index d'un élément.
+```
+>> toto.indexOf(5)
+<- 1
+```
 
 
