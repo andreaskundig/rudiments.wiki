@@ -80,4 +80,41 @@ Un Array vient avec des fonctions qui sont utiles pour travailler avec. Par exem
 <- 1
 ```
 
+Nous avons vu que toto peut être du type nombre ou du type Array. Il peut aussi être du texte, c'est le type string.
+On crée un string en l'écrivant entre des guillemets:
+```
+>> toto = "blabla"
+```
+On peut aussi l'écrire avec des guillemets simples.
+```
+>> toto = 'blabla'
+```
+On peut aussi mettre des string dans un array. C'est sous cette forme qu'_eloquent javascript_ décrit un niveau de jeu.
+```
+>> toto = ['blabla', 'blibli', 'bloblo']
+```
+D'ailleurs c'est plus propre de faire comme _eloquent javascript_ et de déclarer la variable avec **var** (on verra pourquoi un autre jour)
+```
+>> var toto = ['blabla', 'blibli', 'bloblo']
+```
+
+
+## Fonctions
+
+La suite du code du jeu commence comme ceci
+```
+function Level(plan) {
+```
+Ceci est une manière de déclarer une fonction. Une fonction permet de garder ensemble des instructions pour les exécuter plus tard, autant de fois qu'on veut.
+
+Cette fonction
+```
+>> function ajouteTrois(nombre) { return nombre + 3};
+-> undefined
+>> ajouteTrois(2)
+-> 5
+>> ajouteTrois(10)
+-> 13
+
+```
 
