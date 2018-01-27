@@ -107,10 +107,13 @@ function Level(plan) {
 ```
 Ceci est une manière de déclarer une fonction. Une fonction permet de garder ensemble des instructions pour les exécuter plus tard, autant de fois qu'on veut.
 
-Cette fonction
+Voici la définition d'une fonction qui s'appelle _ajouteTrois_. Elle prend en argument une variable nommée _num_. Elle additionne 3 à _num_ et retourne le résultat de l'addition.
 ```
->> function ajouteTrois(nombre) { return nombre + 3};
+>> function ajouteTrois(num) { return num+ 3};
 -> undefined
+```
+Voilà comment appeler la fonction.
+```
 >> ajouteTrois(2)
 -> 5
 >> ajouteTrois(10)
